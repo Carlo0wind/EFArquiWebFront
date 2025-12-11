@@ -1,0 +1,22 @@
+.app-container {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.content-container {
+  flex: 1;
+  overflow: auto;
+  background-color: #f5f5f5;
+}
+
+.content-container.with-navbar {
+  height: calc(100vh - 64px);
+}
+
+@media (max-width: 599px) {
+  .content-container.with-navbar {
+    height: calc(100vh - 56px);
+  }
+}

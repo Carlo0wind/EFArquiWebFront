@@ -1,0 +1,36 @@
+<mat-toolbar color="primary" class="app-toolbar">
+  <button mat-icon-button (click)="navigateToHome()" matTooltip="Inicio" class="logout-button">
+    <mat-icon>home</mat-icon>
+  </button>
+  <button mat-icon-button [matMenuTriggerFor]="menu" matTooltip="Menú" class="logout-button">
+    <mat-icon>menu</mat-icon>
+  </button>
+
+  <mat-menu #menu="matMenu">
+    <button mat-menu-item (click)="navigateToHome()">
+      <mat-icon>home</mat-icon>
+      <span>Inicio</span>
+    </button>
+    @if (isPoliRole()) {
+<!--      //CAMBIAR AL ROLE QUE SE DESEA-->
+      <button mat-menu-item (click)="navigateToReportes()">
+        <mat-icon>bar_chart</mat-icon>
+        <span>Reportes</span>
+      </button>
+    }
+  </mat-menu>
+
+  <span class="spacer"></span>
+
+  <div class="user-info">
+    <mat-icon>person</mat-icon>
+    <span class="username">{{ username }}</span>
+    <span class="separator">|</span>
+    <mat-icon>admin_panel_settings</mat-icon>
+    <span class="role">{{ userRole }}</span>
+  </div>
+
+  <button mat-icon-button (click)="logout()" matTooltip="Cerrar Sesión" class="logout-button">
+    <mat-icon>exit_to_app</mat-icon>
+  </button>
+</mat-toolbar>

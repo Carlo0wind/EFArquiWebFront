@@ -1,0 +1,11 @@
+<div class="container">
+  <h2>Reporte de Incidentes por Tipo</h2>
+  <app-charts
+    [chartType]="'pie'"
+    [labels]="labels"
+    [data]="data"
+    title="Cantidad de Incidentes por Tipo"
+    [colors]="['#EF5350', '#42A5F5', '#66BB6A', '#FFA726']"
+  >
+  </app-charts>
+</div>

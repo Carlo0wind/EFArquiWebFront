@@ -1,0 +1,29 @@
+<div class="reportes-container">
+  <mat-card class="reportes-card">
+    <mat-card-header>
+      <mat-card-title class="card-title">
+        Cantidad de Incidentes por Tipo
+      </mat-card-title>
+    </mat-card-header>
+
+    <mat-card-content class="card-content">
+        <div class="reportes-grid">
+          <!-- Gráfico de Barras -->
+          <div class="grid-item grafico-section">
+            <app-grafico-barras-component
+              [datos]="datosIncidentes"
+              [titulo]="'Figura 1. Cantidad de incidentes por tipo'">
+            </app-grafico-barras-component>
+          </div>
+
+          <!-- Tabla de Datos -->
+          <div class="grid-item tabla-section">
+            <app-tabla-datos-component
+              [datos]="datosIncidentes"
+              [titulo]="'Tabla 1. Cantidad de incidentes por tipo'">
+            </app-tabla-datos-component>
+          </div>
+        </div>
+    </mat-card-content>
+  </mat-card>
+</div>

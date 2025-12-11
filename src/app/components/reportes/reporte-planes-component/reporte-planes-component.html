@@ -1,0 +1,31 @@
+<div class="container">
+
+  <h2>Reporte de Planes Alimenticios</h2>
+  <!-- FILTROS -->
+  <div class="row">
+    <div class="col">
+      <label>Fecha Inicio</label>
+      <input type="date" [(ngModel)]="fechaInicio" class="form-control">
+    </div>
+
+    <div class="col">
+      <label>Fecha Fin</label>
+      <input type="date" [(ngModel)]="fechaFin" class="form-control">
+    </div>
+
+    <div class="col">
+      <button class="btn btn-primary mt-4" (click)="filtrar()">
+        Filtrar
+      </button>
+    </div>
+  </div>
+  <hr>
+  <!-- GRÁFICO REUTILIZABLE -->
+  <app-charts
+    *ngIf="labels.length > 0"
+    [chartType]="'bar'"
+    [labels]="labels"
+    [data]="data"
+    title="Cantidad de Planes por Tipo"
+  ></app-charts>
+</div>

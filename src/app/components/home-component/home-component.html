@@ -1,0 +1,43 @@
+<div class="home-container">
+  <mat-card class="exam-card">
+    <div class="card-header">
+      <h1 class="title">Examen Final</h1>
+    </div>
+
+    <mat-card-content class="card-content">
+      <div class="student-info">
+        <p class="info-line">
+          <span class="label">Nombre:</span>
+          <span class="value">{{ studentData.nombre }}</span>
+        </p>
+        <p class="info-line">
+          <span class="label">Codigo:</span>
+          <span class="value">{{ studentData.codigo }}</span>
+        </p>
+      </div>
+
+      <div class="photo-container">
+        <img
+          [src]="studentData.fotoUrl"
+          alt="Foto del estudiante"
+          class="student-photo"
+          (error)="onImageError($event)">
+        <div class="photo-placeholder">Su Foto</div>
+      </div>
+
+      <div class="section-info">
+        <p class="info-line">
+          <span class="label">Sección:</span>
+          <span class="value">{{ studentData.seccion }}</span>
+        </p>
+      </div>
+    </mat-card-content>
+
+    <div class="card-footer">
+      <p class="footer-text">UPC - © {{ studentData.anio }}</p>
+    </div>
+  </mat-card>
+
+<!--  <app-reporte-planes-component></app-reporte-planes-component>-->
+<!--  <app-reporte-incidentes-component></app-reporte-incidentes-component>-->
+</div>

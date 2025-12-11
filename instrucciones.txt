@@ -1,0 +1,27 @@
+ng add @angular/material
+ng g c components/login-component --skip-tests
+ng g c components/home-component --skip-tests
+ng g c components/navbar-component --skip-tests
+//Y CADA UNO DE LOS NECESITADOS. EN ESTE CASO SOLO REPORTES ASI QUE NORMAL SEGURAMENTE SHARED/PARA LAS TABLAS
+ng g s services/auth-service --skip-tests
+ng g guard guards/auth --functional
+ng g interceptor interceptors/jwt --functional --skip-tests
+npm install chart.js ng2-charts
+
+
+en angular json
+    "strictPropertyInitialization": false,
+
+crear environments
+export const environment = {
+  production: false,
+  apiUrl: 'http://localhost:8080/api'
+};
+
+en app.config.ts
+    provideHttpClient(withInterceptors([jwtInterceptor]))
+
+añadir servicios
+añadir models
+
+ npm install chart.js ng2-charts

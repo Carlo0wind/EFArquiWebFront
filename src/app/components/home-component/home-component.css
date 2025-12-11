@@ -1,0 +1,160 @@
+.home-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 64px);
+  padding: 20px;
+  background-color: #f5f5f5;
+}
+
+.exam-card {
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-header {
+  background-color: #330066;
+  padding: 16px 24px;
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  color: white;
+  font-size: 24px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.card-content {
+  padding: 32px 24px !important;
+  background-color: white;
+}
+
+.student-info {
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.info-line {
+  margin: 8px 0;
+  font-size: 15px;
+  color: #333;
+}
+
+.label {
+  font-weight: 600;
+  color: #555;
+}
+
+.value {
+  color: #333;
+  margin-left: 4px;
+}
+
+.photo-container {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+  height: 380px;
+  margin: 24px auto;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  overflow: hidden;
+  background-color: #f8f9fa;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.student-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-placeholder {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: #999;
+  font-size: 16px;
+  font-weight: 500;
+  pointer-events: none;
+  background-color: rgba(255, 255, 255, 0.9);
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+/* Ocultar placeholder cuando hay imagen */
+.student-photo:not([src*="default-avatar"]) ~ .photo-placeholder {
+  display: none;
+}
+
+.section-info {
+  margin-top: 24px;
+  text-align: center;
+}
+
+.card-footer {
+  background-color: #f8f9fa;
+  padding: 12px 24px;
+  text-align: center;
+  border-top: 1px solid #e0e0e0;
+}
+
+.footer-text {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* Responsive */
+@media (max-width: 599px) {
+  .home-container {
+    min-height: calc(100vh - 56px);
+    padding: 16px;
+  }
+
+  .exam-card {
+    max-width: 100%;
+  }
+
+  .title {
+    font-size: 20px;
+  }
+
+  .card-content {
+    padding: 24px 16px !important;
+  }
+
+  .photo-container {
+    max-width: 240px;
+    height: 180px;
+  }
+
+  .info-line {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 400px) {
+  .photo-container {
+    max-width: 200px;
+    height: 150px;
+  }
+
+  .card-header {
+    padding: 12px 16px;
+  }
+
+  .title {
+    font-size: 18px;
+  }
+}

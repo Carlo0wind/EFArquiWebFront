@@ -1,0 +1,13 @@
+<div class="grafico-container">
+  <h3 class="grafico-titulo">{{ titulo }}</h3>
+  <div class="chart-wrapper">
+    <canvas
+      baseChart
+      [datasets]="barChartData"
+      [labels]="barChartLabels"
+      [options]="barChartOptions"
+      [legend]="barChartLegend"
+      [type]="barChartType">
+    </canvas>
+  </div>
+</div>

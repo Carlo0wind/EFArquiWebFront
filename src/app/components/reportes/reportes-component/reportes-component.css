@@ -1,0 +1,96 @@
+.reportes-container {
+  padding: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.reportes-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+mat-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 24px;
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.card-title {
+  font-size: 24px;
+  font-weight: 500;
+  color: #333;
+  margin: 0;
+}
+
+.header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.card-content {
+  padding: 24px;
+  min-height: 400px;
+}
+
+/* Estados de carga */
+.loading-container,
+.error-container,
+.empty-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 48px 24px;
+  text-align: center;
+  min-height: 400px;
+}
+
+.loading-text,
+.error-text,
+.empty-text {
+  margin-top: 16px;
+  font-size: 16px;
+  color: #666;
+}
+
+.error-icon,
+.empty-icon {
+  font-size: 64px;
+  width: 64px;
+  height: 64px;
+  color: #999;
+}
+
+.error-icon {
+  color: #f44336;
+}
+
+/* Grid de reportes */
+.reportes-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+@media (min-width: 1024px) {
+  .reportes-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.grid-item {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+  min-height: 400px;
+}
+
+.grafico-section,
+.tabla-section {
+  display: flex;
+  flex-direction: column;
+}
