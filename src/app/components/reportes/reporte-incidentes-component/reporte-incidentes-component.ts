@@ -1,7 +1,6 @@
 import {Component, OnInit} from '@angular/core';
 import {Charts} from '../../../shared/charts/charts';
 import {FormsModule} from '@angular/forms';
-import {NgIf} from '@angular/common';
 import {IncidenteService} from '../../../services/incidente-service';
 
 @Component({
@@ -9,7 +8,6 @@ import {IncidenteService} from '../../../services/incidente-service';
   imports: [
     Charts,
     FormsModule,
-    NgIf
   ],
   templateUrl: './reporte-incidentes-component.html',
   styleUrl: './reporte-incidentes-component.css',

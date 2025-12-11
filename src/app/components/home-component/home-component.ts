@@ -1,16 +1,13 @@
 import {Component, OnInit} from '@angular/core';
 import {AuthService} from '../../services/auth-service';
 import {MatCard, MatCardContent} from '@angular/material/card';
-import {ReportePlanesComponent} from '../reportes/reporte-planes-component/reporte-planes-component';
-import {ReporteIncidentesComponent} from '../reportes/reporte-incidentes-component/reporte-incidentes-component';
 
 @Component({
   selector: 'app-home-component',
   imports: [
     MatCardContent,
     MatCard,
-    ReportePlanesComponent,
-    ReporteIncidentesComponent,
+
   ],
   templateUrl: './home-component.html',
   styleUrl: './home-component.css',
